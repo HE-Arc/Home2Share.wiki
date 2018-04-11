@@ -1,4 +1,4 @@
-# Informations générale
+# Informations générales
 
 **Nom :** Home2Share
 
